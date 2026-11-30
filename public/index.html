@@ -19,16 +19,16 @@
   <section class="hero" aria-labelledby="intro">
     <div>
       <p class="eyebrow">Hello, I’m Aarish Khatib</p>
-      <h1 id="intro">I build things for the <em>web</em><br class="wide"> and beyond.</h1>
+      <h1 id="intro">Software for <em>real</em> workflows.</h1>
       <p class="intro">I’m a student developer building local-first software, from home-server infrastructure to AI workspaces and creator tools.</p>
       <a class="button" href="#projects">Explore my work</a>
     </div>
-    <aside class="hero-aside" aria-label="Featured work">
-      <p class="eyebrow">Featured project</p>
-      <h2>HomeOS</h2>
-      <p>A Go control plane for self-hosted apps. Explore the server, its console prototype, and the companion Minecraft server runner.</p>
-      <a href="#homeos-case-study">Read the HomeOS case study</a>
-    </aside>
+    <figure class="hero-preview">
+      <a class="preview-frame" href="#homeos-case-study" aria-label="Read the HomeOS case study">
+        <img src="/images/homeos-console.webp" width="1200" height="840" fetchpriority="high" alt="HomeOS console prototype showing its overview and server controls">
+      </a>
+      <figcaption><span><strong>HomeOS</strong> · Prototype with sample data</span><a href="#homeos-case-study">Case study</a></figcaption>
+    </figure>
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-title">
@@ -79,6 +79,10 @@
           <h3 id="clipper-title">Clipper Automation</h3>
           <p>Getting from a long recording to a short video with caption copy ready to paste.</p>
         </header>
+        <figure class="case-preview">
+          <img src="/images/clipper-upload-desk.webp" width="1200" height="840" loading="lazy" decoding="async" alt="Clipper Upload Desk prototype showing sample clips and upload status">
+          <figcaption>Upload Desk prototype · Sample clips</figcaption>
+        </figure>
         <dl>
           <div><dt>How it works</dt><dd>The pipeline checks creator permission before processing, transcribes locally, and uses FFmpeg to render vertical clips. Each clip’s platform folder has its video and matching description.</dd></div>
           <div><dt>How to try it</dt><dd>Follow the Windows setup, then run the <code>doctor</code> command. The workflow prepares files for manual upload and ships with an empty creator allowlist.</dd></div>
