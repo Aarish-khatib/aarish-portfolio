@@ -41,11 +41,6 @@ for link in page.links:
         assert url.scheme == "https" and url.netloc == "github.com", link
     else:
         assert link == "/" or url.scheme == "data", link
-for img in page.images:
-    assert img.get("alt")
-    assert img.get("src", "").startswith("/images/")
-    assert (public / img["src"].lstrip("/")).is_file()
-    assert int(img["width"]) > 0 and int(img["height"]) > 0
-assert len(page.images) == 2
+assert not page.images, "The portfolio layout should not contain project images."
 assert len({link for link in page.links if link.startswith("https://github.com/Aarish-khatib/")}) >= 5
 print("Portfolio structure, navigation, styles, and public contact links passed.")
