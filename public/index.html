@@ -17,37 +17,34 @@
 </header>
 <main id="main" class="wrap">
   <section class="hero" aria-labelledby="intro">
-    <div>
-      <p class="eyebrow">Hello, I’m Aarish Khatib</p>
-      <h1 id="intro">Software for <em>real</em> workflows.</h1>
-      <p class="intro">I’m a student developer building local-first software, from home-server infrastructure to AI workspaces and creator tools.</p>
-      <a class="button" href="#projects">Explore my work</a>
+    <h1 id="intro">Aarish <em>Khatib.</em></h1>
+    <div class="hero-note">
+      <p class="intro">I’m a student developer building local-first software for home servers, creative work, and the web.</p>
+      <a class="work-link" href="#projects">Explore selected work</a>
     </div>
-    <figure class="hero-preview">
-      <a class="preview-frame" href="#homeos-case-study" aria-label="Read the HomeOS case study">
-        <img src="/images/homeos-console.webp" width="1200" height="840" fetchpriority="high" alt="HomeOS console prototype showing its overview and server controls">
-      </a>
-      <figcaption><span><strong>HomeOS</strong> · Prototype with sample data</span><a href="#homeos-case-study">Case study</a></figcaption>
-    </figure>
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-title">
     <div class="section-head"><h2 id="projects-title">Selected work</h2><a href="https://github.com/Aarish-khatib?tab=repositories">All repositories</a></div>
+    <div class="featured">
+      <article>
+        <p class="eyebrow">Self-hosting · Go</p>
+        <h3><a href="#homeos-case-study">HomeOS</a></h3>
+        <p>A control plane for apps and jobs on a home server.</p>
+        <a href="#homeos-case-study">Read the HomeOS case study</a>
+      </article>
+      <article>
+        <p class="eyebrow">Creator tools · Python</p>
+        <h3><a href="#clipper-case-study">Clipper Automation</a></h3>
+        <p>Turn approved footage into short-form videos and ready-to-paste descriptions.</p>
+        <a href="#clipper-case-study">Read the Clipper case study</a>
+      </article>
+    </div>
     <ul class="work">
-      <li>
-        <div><p class="eyebrow">Self-hosting · Go</p><h3>HomeOS</h3></div>
-        <p>A home-server control plane with local state, jobs, and a Docker Compose runtime. The server and console are in active development.</p>
-        <div class="project-links"><a href="https://github.com/Aarish-khatib/HomeOS">Server source</a><a href="https://github.com/Aarish-khatib/UIUX-Redesigns/tree/main/homeos">Console prototype</a></div>
-      </li>
       <li>
         <div><p class="eyebrow">Creative software · TypeScript</p><h3>Limitless AI</h3></div>
         <p>A local-first workspace for AI chat, creative media, and editable artifacts. Hosted model features require provider setup.</p>
         <div class="project-links"><a href="https://github.com/Aarish-khatib/Limitless-AI">Limitless AI source</a></div>
-      </li>
-      <li>
-        <div><p class="eyebrow">Creator tools · Python</p><h3>Clipper Automation</h3></div>
-        <p>A Windows-oriented workflow that prepares vertical clips from approved sources, generates descriptions, and organizes exports for manual upload.</p>
-        <div class="project-links"><a href="https://github.com/Aarish-khatib/clipper-automation/tree/main/projects/clipper">Clipper setup and source</a><a href="#clipper-case-study">Read the case study</a></div>
       </li>
       <li>
         <div><p class="eyebrow">Server operations · Python</p><h3>Hearthside</h3></div>
@@ -79,10 +76,6 @@
           <h3 id="clipper-title">Clipper Automation</h3>
           <p>Getting from a long recording to a short video with caption copy ready to paste.</p>
         </header>
-        <figure class="case-preview">
-          <img src="/images/clipper-upload-desk.webp" width="1200" height="840" loading="lazy" decoding="async" alt="Clipper Upload Desk prototype showing sample clips and upload status">
-          <figcaption>Upload Desk prototype · Sample clips</figcaption>
-        </figure>
         <dl>
           <div><dt>How it works</dt><dd>The pipeline checks creator permission before processing, transcribes locally, and uses FFmpeg to render vertical clips. Each clip’s platform folder has its video and matching description.</dd></div>
           <div><dt>How to try it</dt><dd>Follow the Windows setup, then run the <code>doctor</code> command. The workflow prepares files for manual upload and ships with an empty creator allowlist.</dd></div>
