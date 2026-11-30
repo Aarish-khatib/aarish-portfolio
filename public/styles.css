@@ -43,3 +43,30 @@ h3{font-size:clamp(1.6rem,3vw,2.25rem);font-weight:400}
 
 .project-links{display:grid;justify-items:start;gap:.3rem}
 .more-work{color:var(--quiet);margin:1.25rem 0 0}
+
+.case-studies {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+.case-study {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  background: var(--warm);
+  border-top: 2px solid var(--olive);
+  scroll-margin-top: 1rem;
+}
+.case-study:target { border-top-color: var(--accent); }
+.case-study header p:last-child, .case-study dd { color: var(--quiet); }
+.case-study header p:last-child { margin: .65rem 0 0; }
+.case-study dl { margin: 1.25rem 0; }
+.case-study dl div { padding: .7rem 0; border-top: 1px solid var(--rule); }
+.case-study dt { font-weight: 650; }
+.case-study dd { margin: .25rem 0 0; }
+.case-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: auto 0 0; }
+.case-links a { font-weight: 650; }
+@media (max-width: 680px) {
+  .case-studies { grid-template-columns: 1fr; }
+}
