@@ -70,28 +70,44 @@ h3{font-size:clamp(1.6rem,3vw,2.25rem);font-weight:400}
 .more-work{color:var(--quiet);margin:1.25rem 0 0}
 
 .case-studies {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 2.25rem;
+  margin-top: clamp(2.75rem, 6vw, 5rem);
 }
+.case-studies > h3 { margin-bottom: 1.25rem; }
 .case-study {
-  display: flex;
-  flex-direction: column;
-  padding: clamp(1.15rem, 3vw, 2rem);
-  background: var(--warm);
-  border-top: 2px solid var(--olive);
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
+  align-items: start;
+  column-gap: clamp(2rem, 7vw, 6rem);
+  row-gap: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 2.75rem) clamp(.75rem, 2.5vw, 1.75rem);
+  border-top: 1px solid var(--rule);
   scroll-margin-top: 1rem;
 }
-.case-study:target { border-top-color: var(--accent); }
-.case-study header p:last-child, .case-study dd { color: var(--quiet); }
-.case-study header p:last-child { margin: .65rem 0 0; }
-.case-study dl { margin: 1.25rem 0; }
-.case-study dl div { padding: .7rem 0; border-top: 1px solid var(--rule); }
-.case-study dt { font-weight: 650; }
+.case-study:last-child { border-bottom: 1px solid var(--rule); }
+.case-study:target {
+  background: linear-gradient(100deg, rgba(255, 255, 255, .65), transparent);
+  box-shadow: inset 3px 0 var(--accent);
+}
+.case-study h4 {
+  margin: 0;
+  font: 400 clamp(1.75rem, 4vw, 2.8rem)/1.08 Georgia, 'Times New Roman', serif;
+  letter-spacing: -.045em;
+}
+.case-study header p, .case-study dd { color: var(--quiet); }
+.case-study header p { margin: .6rem 0 0; max-width: 34ch; }
+.case-study dl { margin: 0; max-width: 65ch; }
+.case-study dl div + div { margin-top: .9rem; }
+.case-study dt { font-size: .9rem; font-weight: 700; }
 .case-study dd { margin: .25rem 0 0; }
-.case-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: auto 0 0; }
-.case-links a { font-weight: 650; }
+.case-study code {
+  white-space: nowrap;
+  padding: .1em .3em;
+  border-radius: .2em;
+  background: var(--warm);
+  color: var(--ink);
+}
+.case-links { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin-top: .8rem; }
+.case-links a { font-size: .9rem; font-weight: 650; }
 @media (max-width: 680px) {
-  .case-studies { grid-template-columns: 1fr; }
+  .case-study { grid-template-columns: minmax(0, 1fr); }
 }
