@@ -3,62 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#f5f3ee">
 <meta name="description" content="Aarish Khatib’s software portfolio. Explore real projects in developer tools, automation, web apps, and creative technology.">
 <title>Aarish Khatib — Developer & Builder</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23171717'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia' font-size='23' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23171717'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia' font-size='23' fill='%23f5f3ee'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
-  <div class="wrap navigation">
-    <a href="/" class="wordmark">Aarish Khatib</a>
-    <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </div>
+<header class="wrap masthead">
+  <a href="/" class="wordmark">Aarish<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
-<main id="main">
-  <section class="intro" aria-labelledby="intro">
-    <div class="wrap intro-layout">
-      <div class="intro-title">
-        <p class="label">Independent software projects</p>
-        <h1 id="intro">Software for<br> your own <em>machine.</em></h1>
-      </div>
-      <div class="intro-copy">
-        <p>I’m Aarish, a student developer working on self-hosted servers, creator tools, and web apps.</p>
-        <a class="action" href="#projects">Explore my work</a>
-      </div>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <p class="eyebrow">Hello, I’m Aarish Khatib</p>
+      <h1 id="intro">I build things for the <em>web</em><br class="wide"> and beyond.</h1>
+      <p class="intro">I’m a student developer building local-first software, from home-server infrastructure to AI workspaces and creator tools.</p>
+      <a class="button" href="#projects">Explore my work</a>
     </div>
+    <aside class="hero-aside" aria-label="Featured work">
+      <p class="eyebrow">Featured project</p>
+      <h2>HomeOS</h2>
+      <p>A Go control plane for self-hosted apps. Explore the server, its console prototype, and the companion Minecraft server runner.</p>
+      <a href="https://github.com/Aarish-khatib/HomeOS">Open the repository</a>
+    </aside>
   </section>
-  <section class="wrap work-section" id="projects" aria-labelledby="projects-title">
-    <header class="section-head">
-      <h2 id="projects-title">Selected work</h2>
-      <a href="https://github.com/Aarish-khatib?tab=repositories">All repositories</a>
-    </header>
-    <div class="featured">
-      <article class="feature">
-        <div class="feature-top"><p class="label">Self-hosting</p><p class="label">Go</p></div>
-        <div class="feature-body">
-          <h3>HomeOS</h3>
-          <p>Manage the apps and jobs on a home server from one place.</p>
-          <div class="links"><a href="#homeos-case-study">HomeOS case study</a><a href="https://github.com/Aarish-khatib/HomeOS">Source</a></div>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-top"><p class="label">Creator tools</p><p class="label">Python</p></div>
-        <div class="feature-body">
-          <h3>Clipper Automation</h3>
-          <p>Turn approved footage into vertical clips and write the descriptions for manual upload.</p>
-          <div class="links"><a href="#clipper-case-study">Clipper case study</a><a href="https://github.com/Aarish-khatib/clipper-automation">Source</a></div>
-        </div>
-      </article>
-    </div>
-    <ul class="work-index">
-      <li><h3>Limitless AI</h3><p>A local-first workspace for AI and creative media.</p><a href="https://github.com/Aarish-khatib/Limitless-AI" aria-label="Limitless AI source">Source</a></li>
-      <li><h3>Hearthside</h3><p>Prepare and validate Minecraft server profiles.</p><a href="https://github.com/Aarish-khatib/Hearthside" aria-label="Hearthside source">Source</a></li>
-      <li><h3>Universe</h3><p>Explore space and orbital mechanics in 3D.</p><a href="https://github.com/Aarish-khatib/Universe" aria-label="Universe source">Source</a></li>
+
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="section-head"><h2 id="projects-title">Selected work</h2><a href="https://github.com/Aarish-khatib?tab=repositories">All repositories</a></div>
+    <ul class="work">
+      <li>
+        <div><p class="eyebrow">Self-hosting · Go</p><h3>HomeOS</h3></div>
+        <p>A home-server control plane with local state, jobs, and a Docker Compose runtime. The server and console are in active development.</p>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/HomeOS">Server source</a><a href="https://github.com/Aarish-khatib/UIUX-Redesigns/tree/main/homeos">Console prototype</a><a href="#homeos-case-study">Read the case study</a></div>
+      </li>
+      <li>
+        <div><p class="eyebrow">Creative software · TypeScript</p><h3>Limitless AI</h3></div>
+        <p>A local-first workspace for AI chat, creative media, and editable artifacts. Hosted model features require provider setup.</p>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/Limitless-AI">Limitless AI source</a></div>
+      </li>
+      <li>
+        <div><p class="eyebrow">Creator tools · Python</p><h3>Clipper Automation</h3></div>
+        <p>A Windows-oriented workflow that prepares vertical clips from approved sources, generates descriptions, and organizes exports for manual upload.</p>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/clipper-automation/tree/main/projects/clipper">Clipper setup and source</a><a href="#clipper-case-study">Read the case study</a></div>
+      </li>
+      <li>
+        <div><p class="eyebrow">Server operations · Python</p><h3>Hearthside</h3></div>
+        <p>A Minecraft server runner with tools for validating and preparing a target server profile. Live migration and deployment are still in development.</p>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/Hearthside">Hearthside source</a></div>
+      </li>
+      <li>
+        <div><p class="eyebrow">Scientific visualization · Three.js</p><h3>Universe</h3></div>
+        <p>An interactive 3D exploration of space, scale, and orbital mechanics with a documented distinction between scientific data and illustrative simulation.</p>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/Universe">Universe source</a></div>
+      </li>
     </ul>
-    <p class="more-work">More work <a href="https://github.com/Aarish-khatib/UIUX-Redesigns">UI/UX Redesigns</a><a href="https://github.com/Aarish-khatib/The-Hollow-Crown">The Hollow Crown</a><a href="https://github.com/Aarish-khatib/Questpop">QuestPop</a></p>
     <div class="case-studies" aria-label="Project case studies">
       <article class="case-study" id="homeos-case-study" aria-labelledby="homeos-title">
         <header>
@@ -85,17 +86,18 @@
         <p class="case-links"><a href="https://github.com/Aarish-khatib/clipper-automation/blob/main/projects/clipper/SETUP.md">Clipper Windows setup</a><a href="https://github.com/Aarish-khatib/UIUX-Redesigns/tree/main/clipper">Upload desk prototype</a></p>
       </article>
     </div>
+    <p class="more-work">More work: <a href="https://github.com/Aarish-khatib/UIUX-Redesigns">UI/UX Redesigns</a>, <a href="https://github.com/Aarish-khatib/The-Hollow-Crown">The Hollow Crown</a>, and <a href="https://github.com/Aarish-khatib/Questpop">QuestPop</a>.</p>
   </section>
-  <section class="wrap bio" id="about" aria-labelledby="about-title">
+
+  <section class="section bio" id="about" aria-labelledby="about-title">
     <h2 id="about-title">About me</h2>
-    <p>I build across Go, Python, and TypeScript. I’m interested in tools people can run, understand, and adapt, and I try to make the setup steps as clear as the software itself.</p>
+    <div><p>I’m Aarish, a student developer interested in how interfaces, models, and systems fit together. My projects range from React apps to command-line tooling, AI workspaces, and 3D experiments.</p><p>I’m drawn to software that can run locally, explain what it’s doing, and give people control over their data. I use public repos to show the implementation and document what’s ready to try.</p></div>
+  </section>
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div><h2 id="contact-title">Get in touch</h2><p>Have a project or collaboration in mind? Find my work on GitHub.</p></div>
+    <div class="contact-links"><a class="button" href="https://github.com/Aarish-khatib">GitHub profile</a></div>
   </section>
 </main>
-<footer id="contact">
-  <div class="wrap footer">
-    <h2>Get in touch</h2>
-    <a href="https://github.com/Aarish-khatib">Find me on GitHub</a>
-  </div>
-</footer>
+<footer class="wrap footer"><span>Aarish Khatib</span><a href="#main">Back to top</a></footer>
 </body>
 </html>
