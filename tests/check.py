@@ -27,7 +27,7 @@ page = Page()
 page.feed((public / "index.html").read_text())
 assert page.headings == 1
 assert len(page.ids) == len(set(page.ids))
-assert {"main", "projects", "about", "contact"} <= set(page.ids)
+assert {"main", "projects", "about", "contact", "homeos-case-study", "clipper-case-study"} <= set(page.ids)
 for link in page.links:
     url = urlsplit(link)
     if link.startswith("#"):

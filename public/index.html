@@ -27,7 +27,7 @@
       <p class="eyebrow">Featured project</p>
       <h2>HomeOS</h2>
       <p>A Go control plane for self-hosted apps. Explore the server, its console prototype, and the companion Minecraft server runner.</p>
-      <a href="https://github.com/Aarish-khatib/HomeOS">Open the repository</a>
+      <a href="#homeos-case-study">Read the HomeOS case study</a>
     </aside>
   </section>
 
@@ -47,7 +47,7 @@
       <li>
         <div><p class="eyebrow">Creator tools · Python</p><h3>Clipper Automation</h3></div>
         <p>A Windows-oriented workflow that prepares vertical clips from approved sources, generates descriptions, and organizes exports for manual upload.</p>
-        <div class="project-links"><a href="https://github.com/Aarish-khatib/clipper-automation/tree/main/projects/clipper">Clipper setup and source</a></div>
+        <div class="project-links"><a href="https://github.com/Aarish-khatib/clipper-automation/tree/main/projects/clipper">Clipper setup and source</a><a href="#clipper-case-study">Read the case study</a></div>
       </li>
       <li>
         <div><p class="eyebrow">Server operations · Python</p><h3>Hearthside</h3></div>
@@ -60,6 +60,32 @@
         <div class="project-links"><a href="https://github.com/Aarish-khatib/Universe">Universe source</a></div>
       </li>
     </ul>
+    <div class="case-studies" aria-label="Project case studies">
+      <article class="case-study" id="homeos-case-study" aria-labelledby="homeos-title">
+        <header>
+          <p class="eyebrow">Engineering case study</p>
+          <h3 id="homeos-title">HomeOS</h3>
+          <p>Managing apps and jobs on a home server from one place.</p>
+        </header>
+        <dl>
+          <div><dt>How it works</dt><dd>A Go API manages the catalog and jobs. SQLite stores local state, and Docker Compose runs apps. The console prototype uses sample data.</dd></div>
+          <div><dt>How to evaluate it</dt><dd>Run <code>go test ./...</code> and <code>go build ./...</code> from the server checkout. Installation and recovery on a real host are still being qualified.</dd></div>
+        </dl>
+        <p class="case-links"><a href="https://github.com/Aarish-khatib/HomeOS#development">HomeOS setup</a><a href="https://github.com/Aarish-khatib/UIUX-Redesigns/tree/main/homeos">Console prototype</a></p>
+      </article>
+      <article class="case-study" id="clipper-case-study" aria-labelledby="clipper-title">
+        <header>
+          <p class="eyebrow">Engineering case study</p>
+          <h3 id="clipper-title">Clipper Automation</h3>
+          <p>Getting from a long recording to a short video with caption copy ready to paste.</p>
+        </header>
+        <dl>
+          <div><dt>How it works</dt><dd>The pipeline checks creator permission before processing, transcribes locally, and uses FFmpeg to render vertical clips. Each clip’s platform folder has its video and matching description.</dd></div>
+          <div><dt>How to try it</dt><dd>Follow the Windows setup, then run the <code>doctor</code> command. The workflow prepares files for manual upload and ships with an empty creator allowlist.</dd></div>
+        </dl>
+        <p class="case-links"><a href="https://github.com/Aarish-khatib/clipper-automation/blob/main/projects/clipper/SETUP.md">Clipper Windows setup</a><a href="https://github.com/Aarish-khatib/UIUX-Redesigns/tree/main/clipper">Upload desk prototype</a></p>
+      </article>
+    </div>
     <p class="more-work">More work: <a href="https://github.com/Aarish-khatib/UIUX-Redesigns">UI/UX Redesigns</a>, <a href="https://github.com/Aarish-khatib/The-Hollow-Crown">The Hollow Crown</a>, and <a href="https://github.com/Aarish-khatib/Questpop">QuestPop</a>.</p>
   </section>
 
