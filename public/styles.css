@@ -64,6 +64,17 @@ nav a { display: inline-flex; align-items: center; min-height: 44px; }
     var(--lilac);
   border-radius: 2.75rem 7rem 2.75rem 2.75rem;
 }
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(rgb(98 69 128 / .27) 1px, transparent 1px);
+  background-size: 9px 9px;
+  mask-image: radial-gradient(ellipse 49% 95% at 105% 0%, black, transparent);
+  pointer-events: none;
+  content: "";
+}
 .hero h1 {
   font-size: clamp(2.75rem, 7.1vw, 6.1rem);
   font-weight: 640;
@@ -142,6 +153,7 @@ h2 { font-size: clamp(1.65rem, 3.1vw, 2.75rem); line-height: 1.1; letter-spacing
   padding: clamp(1.15rem, 3.4vw, 2.5rem);
   background: var(--lilac);
   border-radius: 2rem 2rem 2rem .65rem;
+  box-shadow: inset 0 1px rgb(255 255 255 / .68), 0 8px 20px rgb(40 32 51 / .07);
 }
 .feature + .feature {
   background: var(--butter);
@@ -161,7 +173,23 @@ h2 { font-size: clamp(1.65rem, 3.1vw, 2.75rem); line-height: 1.1; letter-spacing
 }
 .feature .summary { margin-top: .7rem; color: var(--muted); max-width: 37ch; }
 .links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1.2rem; }
-.feature .links { margin-top: 1.2rem; }
+.feature .links { gap: .5rem; margin-top: 1.2rem; }
+.feature .links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .42em;
+  min-height: 44px;
+  padding: .45rem .75rem;
+  border: 1px solid rgb(40 32 51 / .22);
+  border-radius: 999px;
+  background: rgb(255 255 255 / .35);
+  text-decoration: none;
+}
+.feature .links a:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+  background: var(--paper);
+  text-decoration: underline;
+}
 .feature details { width: 100%; border-top: 1px solid rgb(40 32 51 / .19); margin-top: 1.5rem; }
 .feature details summary {
   cursor: pointer;
@@ -230,5 +258,9 @@ code { font-family: var(--mono); white-space: nowrap; color: var(--ink); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .action { transition: background-color 160ms ease, border-color 160ms ease; }
+  .action, .feature .links a { transition: background-color 160ms ease, border-color 160ms ease; }
+  .arrow { transition: translate 160ms ease; }
+  a:is(:hover, :focus-visible) .arrow-external { translate: 2px -2px; }
+  a:is(:hover, :focus-visible) .arrow-down { translate: 0 2px; }
+  a:is(:hover, :focus-visible) .arrow-up { translate: 0 -2px; }
 }
