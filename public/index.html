@@ -8,6 +8,7 @@
   <title>Aarish Khatib — Software Portfolio</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23251e2f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='system-ui' font-size='20' fill='%23f6f2fc'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/mystery.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -23,11 +24,10 @@
   <main class="wrap" id="main" tabindex="-1">
     <section class="hero" aria-labelledby="intro">
       <div>
-        <p class="hero-byline">By Aarish Khatib</p>
         <h1 id="intro">Software you<br> can run <em>locally.</em></h1>
       </div>
       <div class="hero-aside">
-        <p>I’m a student developer building software for home servers, media workflows, and the web.</p>
+        <p>I’m <strong>Aarish Khatib</strong>, a student developer building software for home servers, media workflows, and the web.</p>
         <a class="action" href="#projects">Explore my work <span class="arrow arrow-down" aria-hidden="true"></span></a>
       </div>
     </section>
@@ -40,7 +40,10 @@
 
       <div class="featured" id="case-studies-title">
         <article class="feature" id="homeos-case-study" tabindex="-1" aria-labelledby="homeos-title">
-          <p class="label">Self-hosting / Go</p>
+          <div class="feature-kicker">
+            <p class="label">Self-hosting / Go</p>
+            <button type="button" class="mystery-marker" data-mystery="archive" aria-label="Inspect the archive mark" aria-haspopup="dialog" hidden><span aria-hidden="true"></span></button>
+          </div>
           <h3 id="homeos-title">HomeOS</h3>
           <p class="summary">Manage the apps and jobs on a home server from one place.</p>
           <div class="links">
@@ -55,7 +58,10 @@
           </details>
         </article>
         <article class="feature" id="clipper-case-study" tabindex="-1" aria-labelledby="clipper-title">
-          <p class="label">Creator tools / Python</p>
+          <div class="feature-kicker">
+            <p class="label">Creator tools / Python</p>
+            <button type="button" class="mystery-marker" data-mystery="signal" aria-label="Inspect the signal mark" aria-haspopup="dialog" hidden><span aria-hidden="true"></span></button>
+          </div>
           <h3 id="clipper-title">Clipper Automation</h3>
           <p class="summary">Turn approved footage into vertical clips with descriptions ready to paste.</p>
           <div class="links">
@@ -99,11 +105,11 @@
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
         <p>I like building tools that explain what they’re doing and give people control over their data. My public repos show what’s working, how to try it, and what’s still in development.</p>
-        <details class="field-note">
-          <summary><span class="spark" aria-hidden="true"></span> A small mystery</summary>
-          <p>One stays at home, one cuts time, one puts the solar system in your browser. Can you name all three?</p>
-          <a class="text-link" href="#projects">Find the three projects <span class="arrow arrow-up" aria-hidden="true"></span></a>
-        </details>
+        <button type="button" class="mystery-journal" data-mystery="journal" aria-haspopup="dialog" hidden>
+          <span class="mystery-spark" aria-hidden="true"></span>
+          Open the mystery journal
+          <span id="journal-count" aria-hidden="true">0/3</span>
+        </button>
       </section>
       <section id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
@@ -115,7 +121,20 @@
 
   <footer class="wrap footer">
     <span>Aarish Khatib</span>
+    <button type="button" class="mystery-marker" data-mystery="orbit" aria-label="Inspect the orbit mark" aria-haspopup="dialog" hidden><span aria-hidden="true"></span></button>
     <a href="#main">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
   </footer>
+  <dialog class="mystery-dialog" id="mystery-dialog" aria-labelledby="mystery-title" aria-describedby="mystery-description">
+    <div class="mystery-art" aria-hidden="true"><span></span></div>
+    <form method="dialog"><button class="mystery-close" value="close" autofocus aria-label="Close mystery">×</button></form>
+    <div class="mystery-body">
+      <p class="label" id="mystery-status"></p>
+      <h2 id="mystery-title" tabindex="-1"></h2>
+      <p id="mystery-description"></p>
+      <div class="mystery-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+      <ol class="mystery-hints" id="mystery-hints" hidden></ol>
+      <button type="button" class="action" id="mystery-next"></button>
+    </div>
+  </dialog>
 </body>
 </html>
