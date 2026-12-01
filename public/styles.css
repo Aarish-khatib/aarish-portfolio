@@ -81,12 +81,10 @@ nav a { display: inline-flex; align-items: center; min-height: 44px; }
   line-height: .96;
   letter-spacing: -.086em;
 }
-.hero-tagline {
-  margin-top: .9rem;
-  color: var(--muted);
-  font-size: clamp(1rem, 2.35vw, 1.45rem);
-  font-weight: 570;
-  letter-spacing: -.025em;
+.hero-byline {
+  margin-bottom: .85rem;
+  color: var(--accent);
+  font: 650 .9375rem/1.4 var(--mono);
 }
 .hero h1 em {
   color: var(--accent);
